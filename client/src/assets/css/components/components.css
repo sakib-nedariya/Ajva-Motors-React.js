@@ -1,0 +1,151 @@
+/************ TABLE OF CONTENTS ***************
+
+	-----------------
+    02. COMPONENTS css
+	-----------------
+		2.1 Back to top
+		2.2 Theme Settings
+		2.3 Buttons
+		2.4 Animations
+		2.5 Preloader
+		2.6 Background 
+		2.7 Carousel
+		2.8 Nice Select
+		2.9 Pagination
+		2.10 Offcanvas
+		2.11 Breadcrumb
+		2.12 Accordion
+		2.13 Tab
+		2.14 Modal
+		2.15 Section Title
+		2.16 Ragne Slider
+		2.17 Select 2
+		2.18 Flatpicker
+		2.19 Search
+
+/*----------------------------------------*/
+/*  Variables CSS
+/*----------------------------------------*/
+
+@import url(../base/variables.css);
+
+/*----------------------------------------*/
+/*  2.1 Back to top
+/*----------------------------------------*/
+.back-to-top-wrapper {
+  position: fixed;
+  right: 20px;
+  bottom: 0;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+  display: block;
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  border-radius: 50%;
+}
+
+@media only screen and (max-width: 767px) {
+  .back-to-top-wrapper {
+    right: 20px;
+    bottom: 20px;
+  }
+}
+
+.back-to-top-wrapper.back-to-top-btn-show {
+  visibility: visible;
+  opacity: 1;
+  bottom: 50px;
+}
+
+.back-to-top-btn {
+  display: inline-block;
+  width: 44px;
+  height: 44px;
+  line-height: 44px;
+  text-align: center;
+  background: var(--jp-common-black);
+  box-shadow: 0px 8px 16px rgba(3, 4, 28, 0.3);
+  color: var(--jp-common-white);
+  border-radius: 50%;
+}
+
+.back-to-top-btn svg {
+  -webkit-transform: translateY(-2px);
+  -moz-transform: translateY(-2px);
+  -ms-transform: translateY(-2px);
+  -o-transform: translateY(-2px);
+  transform: translateY(-2px);
+}
+
+.back-to-top-btn:hover {
+  -webkit-transform: translateY(-4px);
+  -moz-transform: translateY(-4px);
+  -ms-transform: translateY(-4px);
+  -o-transform: translateY(-4px);
+  transform: translateY(-4px);
+}
+
+/*----------------------------------------*/
+/*  2.2 Theme Settings
+  /*----------------------------------------*/
+/*----------------------------------------*/
+/*  2.3 Buttons
+  /*----------------------------------------*/
+.jp-btn-1 {
+  font-family: var(--jp-ff-body);
+  color: var(--jp-common-white);
+  font-size: 16px;
+  display: inline-block;
+  height: 45px;
+  width: 100%;
+  border-radius: var(--jp-5-border-radius);
+  text-decoration: none;
+  cursor: pointer;
+  background-color: var(--jp-primary);
+  -webkit-transition: all 0.3s 0s ease-out;
+  -moz-transition: all 0.3s 0s ease-out;
+  -ms-transition: all 0.3s 0s ease-out;
+  -o-transition: all 0.3s 0s ease-out;
+  transition: all 0.3s 0s ease-out;
+}
+
+.jp-btn-1:hover {
+  box-shadow: 0 10px 15px -5px rgba(21, 36, 34, 0.1);
+  color: var(--jp-common-black);
+  background-color: var(--jp-primary-light);
+}
+
+.jp-btn-1 span {
+  margin-left: 5px;
+  transform: translateY(-1px);
+}
+
+.jp-btn-2 {
+  font-family: var(--jp-ff-body);
+  color: var(--jp-common-white);
+  font-size: 16px;
+  display: inline-block;
+  padding: var(--jp-btn-common-padding);
+  border-radius: var(--jp-5-border-radius);
+  text-decoration: none;
+  cursor: pointer;
+  background-color: var(--jp-primary);
+  -webkit-transition: all 0.3s 0s ease-out;
+  -moz-transition: all 0.3s 0s ease-out;
+  -ms-transition: all 0.3s 0s ease-out;
+  -o-transition: all 0.3s 0s ease-out;
+  transition: all 0.3s 0s ease-out;
+}
+
+.jp-btn-2:hover {
+  box-shadow: 0 10px 15px -5px rgba(21, 36, 34, 0.1);
+  color: var(--jp-common-black);
+  background-color: var(--jp-primary-light);
+}
+
+.jp-btn-2 span {
+  margin-left: 5px;
+  transform: translateY(-1px);
+}

@@ -1,0 +1,27 @@
+@import url(../../base/variables.css);
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  border-bottom: 1px solid var(--jp-border-primary);
+  padding: 1rem;
+  margin-left: 270px;
+}
+
+.navbar .menu_toggle {
+  display: none;
+  background: none;
+  border: none;
+}
+
+@media (max-width: 991px) {
+  .navbar {
+    margin-left: 0px;
+    justify-content: space-between;
+  }
+
+  .navbar .menu_toggle {
+    display: block;
+  }
+}

@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  /**
+      @font family declaration
+      */
+  --jp-ff-body: "Poppins", serif;
+  /**
+      @color declaration
+      */
+  --jp-common-white: #ffffff;
+  --jp-common-black: #000;
+  --jp-grey: #f6f4ee;
+  --jp-primary: #EC6102;
+  --jp-primary-light: #EC6102;
+  --jp-secondary: #403c37;
+  --jp-text-body: #57595f;
+  --jp-dashboard-theme: #f1f5f9;
+  --jp-border-primary: #e2e8f0;
+  --jp-25-border-radius: 25px;
+  --jp-5-border-radius: 5px;
+  --jp-btn-common-padding: 8px 15px;
+  --jp-btn-cancel-color: #878787;
+  --jp-secondary-btn-cancel-color: #878787;
+
+  /* Breakpoint Variables */
+  --xxl-min: 1400px;
+  --xl-min: 1200px;
+  --lg-min: 992px;
+  --md-min: 768px;
+  --sm-min: 576px;
+  --xxl-max: 1399px;
+  --xl-max: 1199px;
+  --lg-max: 991px;
+  --md-max: 767px;
+  --sm-max: 575px;
+}

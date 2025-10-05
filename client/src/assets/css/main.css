@@ -1,0 +1,210 @@
+/*-----------------------------------------------------------------------------------
+
+    Template Name: JeepDial - Create a easy solution for the car rental agencies and customers 
+    Author: Sunasara Husenahmad
+    Description: JeepDial - JeepDial is a easy solution to find the best car for rental to that customer over the India
+    Version: 1.0
+
+-----------------------------------------------------------------------------------
+
+/************ TABLE OF CONTENTS ***************
+
+	-----------------
+    01. THEME CSS
+	-----------------
+		1.1 Theme Default
+		1.2 Common Classes
+		1.3 Default Spacing
+
+	-----------------
+    02. COMPONENTS css
+	-----------------
+		2.1 Back to top
+		2.2 Theme Settings
+		2.3 Buttons
+		2.4 Animations
+		2.5 Preloader
+		2.6 Background 
+		2.7 Carousel
+		2.8 Nice Select
+		2.9 Pagination
+		2.10 Offcanvas
+		2.11 Breadcrumb
+		2.12 Accordion
+		2.13 Tab
+		2.14 Modal
+		2.15 Section Title
+		2.16 Ragne Slider
+		2.17 Select 2
+		2.18 Flatpicker
+		2.19 Search
+	-----------------
+    03. HEADER CSS
+	-----------------
+		3.1 Header Style 1
+
+    ---------------------------------
+	04. MENU CSS
+	---------------------------------
+		4.1 Main menu css
+		4.2 Mobile css
+
+	---------------------------------
+	05. BLOG CSS
+	---------------------------------
+		5.1 Postbox css
+		5.2 Recent Post css
+		5.3 Sidebar css
+		5.4 Blog css
+
+	---------------------------------
+	06. FOOTER CSS
+	---------------------------------
+		6.1 Footer Style 1
+
+	---------------------------------
+	07. PAGES CSS
+	---------------------------------
+		7.1 Hero css
+		7.2 About css
+		7.3 Instragram css
+		7.4 Cta css
+		7.5 Contact css
+		7.6 Contact css
+		7.7 Counter css
+		7.8 Service css
+		7.9 Program css
+		8.0 Testimonial css
+		8.1 Video css
+		8.2 Event css
+		8.3 Category css
+		8.4 Funfact css
+		8.5 Course css
+		8.6 Banner css
+		8.7 Brand css
+		8.8 Team css
+		8.9 Process css
+		9.0 Slider css
+		9.1 Price css
+		9.2 Faq css
+		9.3 Comming soon css
+		9.4 login-register css
+		9.5 Mission css
+		9.6 campus css
+		9.7 leadership css
+		9.8 Become instractor
+		9.9 History css
+		10.0 Admission css
+		10.1 Financial css
+		10.2 shop css
+		10.3 My Account css
+		10.4 Cart css
+
+
+**********************************************/
+/*----------------------------------------*/
+/*  1.1 Theme Default
+/*----------------------------------------*/
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+.jp-accordion .accordion-button .jp-accordion-plus,
+.jp-accordion .accordion-button .jp-accordion-plus::after,
+.jp-accordion .accordion-button .jp-accordion-plus::before,
+.back-to-top-wrapper,
+a,
+button,
+p,
+input,
+select,
+textarea,
+li,
+.transition-3 {
+	-webkit-transition: all 0.3s 0s ease-out;
+	-moz-transition: all 0.3s 0s ease-out;
+	-ms-transition: all 0.3s 0s ease-out;
+	-o-transition: all 0.3s 0s ease-out;
+	transition: all 0.3s 0s ease-out;
+}
+
+.back-to-top-btn {
+	-webkit-transition: transform 0.3s 0s ease-out;
+	-moz-transition: transform 0.3s 0s ease-out;
+	-ms-transition: transform 0.3s 0s ease-out;
+	-o-transition: transform 0.3s 0s ease-out;
+	transition: transform 0.3s 0s ease-out;
+}
+
+.jp-btn span {
+	-webkit-transform: translateY(-1px);
+	-moz-transform: translateY(-1px);
+	-ms-transform: translateY(-1px);
+	-o-transform: translateY(-1px);
+	transform: translateY(-1px);
+}
+
+/* transform */
+.jp-product-tab-2 .nav-tabs .nav-link:not(:first-child)::after,
+.jp-breadcrumb__list span:not(:last-child)::after {
+	-webkit-transform: translateY(-50%);
+	-moz-transform: translateY(-50%);
+	-ms-transform: translateY(-50%);
+	-o-transform: translateY(-50%);
+	transform: translateY(-50%);
+}
+
+/*------------------------------------------
+	variables css start 
+--------------------------------------------*/
+
+@import url(./base/variables.css);
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: var(--jp-ff-body);
+	font-size: 14px;
+	font-weight: normal;
+	color: var(--jp-text-body);
+	line-height: 26px;
+	/* background: var(--jp-dashboard-theme); */
+}
+
+/*----------------------------------------------------
+	typography css, spacing and common classes start 
+-----------------------------------------------------*/
+
+@import url(./base/typography.css);
+@import url(./base/spacing.css);
+@import url(./components/components.css);
+
+/*----------------------------------------------------
+	common css 
+-----------------------------------------------------*/
+
+.d-flex {
+	display: flex;
+}
+
+.align-items-center {
+	align-items: center;
+}
+
+.justify-content-between {
+	justify-content: space-between;
+}
+
+.justify-content-center {
+	justify-content: center;
+}
+
+.justify-content-start {
+	justify-content: start;
+}
+
+.justify-content-end {
+	justify-content: end;
+}
